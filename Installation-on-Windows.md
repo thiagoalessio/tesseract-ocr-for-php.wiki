@@ -1,10 +1,8 @@
-## Installation
-
-### The easy way
+## The easy way
 
 Please check the [.appveyor.yml][] file on this project to see an example of how to setup a Windows environment for this tool.
 
-### Manually
+## Manually
 
 Download and install Tesseract from here:
 https://digi.bib.uni-mannheim.de/tesseract/tesseract-ocr-setup-3.05.01.exe
